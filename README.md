@@ -11,6 +11,8 @@ A simple, fully static site for GitHub Pages. No React, Quarto, npm, or build pr
 - `assets/style.css` — design, typography, and mobile/print layout
 - `assets/network-art.svg` — original decorative network graphic
 - `papers/vendor-competition-norms-pilot.pdf` — linked research brief
+- `papers/ipv-norms-poster.pdf` — IPV norms research poster
+- `assets/ayan-headshot.jpg` — academic headshot
 
 ## Publish on GitHub Pages
 
@@ -29,7 +31,7 @@ Open the relevant HTML file on GitHub and click the pencil icon to edit it. Ther
 - Update research titles and summaries in `research.html`.
 - Update dates, appointments, and education in `cv.html`.
 - The **Print / Save as PDF** button on your CV page uses the browser's print dialog and generates a printable CV. The included `ayan_sayani_cv.pdf` is a static snapshot; **regenerate it after editing your CV**, or remove the PDF download link if you prefer the always-current print button.
-- To add a portrait later, replace the `hero-art` area in `index.html` with your own image; the existing design intentionally uses an original abstract illustration rather than a fabricated portrait.
+- To update the portrait, replace `assets/ayan-headshot.jpg` and adjust its aspect ratio in `assets/style.css` if needed.
 
 ## Before publishing
 
