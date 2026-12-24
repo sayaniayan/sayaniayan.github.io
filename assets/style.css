@@ -200,6 +200,6 @@ h1, h2, h3, h4 { margin: 0; }
 }
 
 /* Academic headshot */
-.hero-art.hero-portrait { aspect-ratio: 747 / 1024; max-width: 320px; background: #fff; align-self: center; }
-.hero-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.hero-art.hero-portrait { aspect-ratio: 865 / 850; max-width: 320px; background: #fff; align-self: center; }
+.hero-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
 @media (max-width: 690px) { .hero-art.hero-portrait { width: min(72%, 280px); margin-inline: auto; } }
